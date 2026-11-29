@@ -697,13 +697,13 @@ footer {
 
 /* Video Editing page title: gold, two thin parallel lines */
 .page-title h2 { color:var(--gold); }
-.page-title .pt-divider { display:block; margin:10px auto 0; width:260px; height:3px; animation:none; border-top:0.5px solid var(--gold); border-bottom:0.5px solid var(--gold); opacity:0.9; }
+.page-title .pt-divider { display:block; margin:10px auto 0; width:260px; height:0; animation:none; border-top:0.5px solid var(--gold); border-bottom:none; opacity:0.9; }
 .page-title .pt-divider::before, .page-title .pt-divider::after, .page-title .pt-divider span { display:none; }
 @media (max-width:600px) {
   .page-title h2 { font-size:2.5rem; line-height:1.1; }
 }
 @media (min-width:601px) {
-  .page-title .pt-divider { height:4px; border-top-width:1px; border-bottom-width:1px; opacity:0.85; }
+  .page-title .pt-divider { height:0; border-top-width:1px; opacity:0.85; }
 }
 
 /* Video Editing title: tighter space above and below */
