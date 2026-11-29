@@ -705,3 +705,11 @@ footer {
 @media (min-width:601px) {
   .page-title .pt-divider { height:4px; border-top-width:1px; border-bottom-width:1px; opacity:0.85; }
 }
+
+/* Video Editing title: tighter space above and below */
+.page-title { padding-top:92px !important; padding-bottom:12px !important; }
+.page-title + .works { margin-top:8px; }
+@media (max-width:600px) {
+  .page-title { padding-top:84px !important; padding-bottom:6px !important; }
+  .page-title + .works { margin-top:4px; }
+}
