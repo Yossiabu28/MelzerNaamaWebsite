@@ -700,7 +700,7 @@ footer {
 @media (max-width:600px) {
   .page-title h2 { font-size:2.5rem; line-height:1.1; }
   .page-title h2 { color:var(--gold); }
-  .page-title .pt-divider { display:block; margin:22px auto 0; width:160px; height:6px; animation:none; border-top:1px solid var(--gold); border-bottom:1px solid var(--gold); }
+  .page-title .pt-divider { display:block; margin:10px auto 0; width:260px; height:3px; animation:none; border-top:0.5px solid var(--gold); border-bottom:0.5px solid var(--gold); opacity:0.9; }
   .page-title .pt-divider::before, .page-title .pt-divider::after { display:none; }
   .page-title .pt-divider span { display:none; }
 }
