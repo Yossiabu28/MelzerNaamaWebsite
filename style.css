@@ -708,7 +708,7 @@ footer {
 
 /* Video Editing title: tighter space above and below */
 .page-title { padding-top:92px !important; padding-bottom:12px !important; }
-.page-title + .works { margin-top:8px; }
+.page-title + .works { margin-top:8px; border-top:none; }
 @media (max-width:600px) {
   .page-title { padding-top:84px !important; padding-bottom:6px !important; }
   .page-title + .works { margin-top:4px; }
