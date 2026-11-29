@@ -252,6 +252,29 @@ nav ul li a:hover::after, nav ul li a.active::after { width:100%; }
 .submit-btn:hover { background:var(--gold); color:var(--bg); }
 
 /* Home contact bar */
+/* ── About ── */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 40px 100px;
+}
+.about-photo { flex: 0 0 340px; }
+.about-photo img { width: 100%; border: 1px solid var(--border); border-radius: 2px; }
+.about-text { max-width: 520px; }
+.about-text p { font-size: 1.02rem; color: var(--white); opacity: 0.85; line-height: 1.9; }
+.about-list { list-style: none; margin: 26px 0; display: flex; flex-direction: column; gap: 18px; }
+.about-list li { position: relative; padding-left: 26px; font-size: 0.95rem; color: var(--white); opacity: 0.75; line-height: 1.8; }
+.about-list li::before { content: ''; position: absolute; left: 0; top: 0.72em; width: 12px; height: 1px; background: var(--gold); }
+.about-list li span { display: block; font-size: 0.63rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); opacity: 1; margin-bottom: 4px; }
+@media (max-width: 900px) {
+  .about { flex-direction: column; gap: 40px; padding: 0 24px 80px; }
+  .about-photo { flex: 0 0 auto; width: min(340px, 85%); }
+}
+
 .home-contact { border-top:1px solid var(--border); padding:70px 40px 100px; text-align:center; }
 .home-contact h2 { font-family:'CameraObscuraDEMO',sans-serif; font-size:2rem; color:var(--gold); margin-bottom:8px; }
 .home-contact .rule { width:48px; height:1px; background:var(--gold); margin:16px auto 36px; }
