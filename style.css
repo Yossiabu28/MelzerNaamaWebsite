@@ -694,3 +694,11 @@ footer {
   .contact-info { gap:16px; }
   .contact-form-side h3 { margin-bottom:18px; }
 }
+
+/* Mobile: Video Editing page title styled like the hero */
+.page-title .pt-divider { display:none; }
+@media (max-width:600px) {
+  .page-title h2 { font-size:2.5rem; line-height:1.1; }
+  .page-title .pt-gold { color:var(--gold); }
+  .page-title .pt-divider { display:flex; margin:22px auto 0; width:200px; animation:none; }
+}
